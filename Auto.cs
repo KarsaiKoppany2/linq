@@ -28,5 +28,13 @@ namespace linq
             }
             return NapiDij * napokSzama;
         }
+        public bool KategoriaEgyezik(string keresettKategoria) 
+        {
+            return Kategoria.ToLower() == keresettKategoria.ToLower();
+        }
+        public override string ToString()
+        {
+            return $"[{Rendszam}] {Tipus}({Kategoria}) - Napi díj: {NapiDij} Ft | Futott km: {FutottKm} km";
+        }
     }
 }
